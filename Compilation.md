@@ -10,7 +10,7 @@ Spica-3.0 kernel zImage
 
     mkdir cm7_spica
     cd cm7_spica
-    repo init -u git://github.com/tom3q/android -b gingerbread
+    repo init -u git://github.com/lulufei/spica-android -b gingerbread
     repo sync
 
 ### Preparing source tree
