@@ -3,6 +3,7 @@
 ### Prerequisites
 
 Repo tool (See first steps of http://source.android.com/source/downloading.html)
+
 Spica-3.0 kernel zImage
 
 ### Getting CM7 for Spica source tree
@@ -58,6 +59,8 @@ The resulting zip package will be placed in out/target/product/spica.
 The "Preparing build environment" section must be executed every time a new shell session is started.
 You can use repo sync -jN instead of repo sync, where N is a number of threads to use to sync the tree in parallel.
 Replace 5 in make -j5 (and make -j5 otapackage) with the number of threads for parallel compilation suitable for your machine. Usually the number of logical CPUs (cores) + 1 is fine, but it also depends on available RAM (-j5 is fine for 4 GB).
+
 Kernel, ROM manager and Google Apps don't have to be copied/downloaded every time a ROM is being compiled. Just only whenever one of them changes (i.e. new GApps version is released).
 Contact GitHub API Training Shop Blog About
+
 © 2017 GitHub, Inc. Ter
